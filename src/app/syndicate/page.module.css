@@ -1,0 +1,103 @@
+.page { padding-top: 112px; }
+
+.hero {
+  padding: 80px 0 60px;
+  border-bottom: 1px solid var(--nemesis-border);
+  background: linear-gradient(180deg, rgba(255,106,0,0.04) 0%, transparent 100%);
+}
+.title { font-size: clamp(1.8rem, 5vw, 4rem); font-weight: 900; line-height: 1.1; margin: 16px 0 20px; }
+.subtitle { color: var(--nemesis-grey); font-size: 1.05rem; max-width: 600px; line-height: 1.65; }
+
+.sectionTitle { font-size: clamp(1.5rem, 2.5vw, 2.2rem); font-weight: 900; margin-bottom: 12px; }
+.sectionSub { color: var(--nemesis-grey); max-width: 520px; margin-bottom: 48px; line-height: 1.6; }
+
+.audience {}
+.audienceGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin-bottom: 28px;
+}
+.audienceStat {
+  padding: 36px 24px;
+  text-align: center;
+  border: 1px solid var(--nemesis-border);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.audNum { font-family: 'Orbitron', sans-serif; font-size: clamp(1.8rem, 3vw, 2.5rem); font-weight: 900; background: var(--grad-brand); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+.audLabel { font-family: 'JetBrains Mono', monospace; font-size: 0.65rem; color: white; letter-spacing: 0.08em; }
+.audSub { font-family: 'JetBrains Mono', monospace; font-size: 0.55rem; color: var(--nemesis-grey-dim); letter-spacing: 0.12em; text-transform: uppercase; }
+.demoBadges { display: flex; gap: 10px; flex-wrap: wrap; }
+
+.tiersSection {}
+.tiersGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  align-items: start;
+}
+.tierCard {
+  background: var(--glass-bg);
+  border: 1px solid var(--glass-border);
+  border-radius: 8px;
+  padding: 32px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  transition: border-color 0.3s, box-shadow 0.3s;
+  position: relative;
+}
+.tierCard:hover { border-color: var(--nemesis-border-bright); box-shadow: var(--glow-sm); }
+.tierHighlight {
+  border-color: var(--nemesis-orange) !important;
+  background: linear-gradient(135deg, rgba(255,106,0,0.12) 0%, rgba(192,57,43,0.06) 100%);
+  animation: border-shimmer 4s ease-in-out infinite;
+}
+.tierBestBadge {
+  position: absolute;
+  top: -12px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: var(--grad-brand);
+  color: white;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.55rem;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+  padding: 4px 12px;
+  border-radius: 2px;
+  white-space: nowrap;
+}
+.tierName { font-family: 'Orbitron', sans-serif; font-size: 0.7rem; font-weight: 700; letter-spacing: 0.1em; color: var(--nemesis-orange); }
+.tierPrice { font-family: 'Orbitron', sans-serif; font-size: clamp(1.2rem, 2vw, 1.6rem); font-weight: 900; color: white; }
+.tierSlots { font-family: 'JetBrains Mono', monospace; font-size: 0.6rem; color: var(--nemesis-grey); letter-spacing: 0.1em; border-bottom: 1px solid var(--nemesis-border); padding-bottom: 16px; margin-bottom: 4px; }
+.tierPerks { list-style: none; display: flex; flex-direction: column; gap: 8px; flex: 1; margin-bottom: 8px; }
+.perk { display: flex; gap: 10px; font-size: 0.78rem; color: var(--nemesis-grey); line-height: 1.5; }
+.perkCheck { color: var(--nemesis-orange); font-size: 0.8rem; font-weight: 700; flex-shrink: 0; margin-top: 1px; }
+
+.addons {}
+.addonGrid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.addonCard { padding: 32px 28px; border: 1px solid var(--nemesis-border); display: flex; flex-direction: column; gap: 10px; }
+.addonName { font-family: 'Orbitron', sans-serif; font-size: 0.75rem; font-weight: 700; letter-spacing: 0.08em; color: white; }
+.addonPrice { font-family: 'Orbitron', sans-serif; font-size: 1.2rem; font-weight: 900; background: var(--grad-brand); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+.addonDesc { font-size: 0.82rem; color: var(--nemesis-grey); line-height: 1.55; }
+
+.contact {}
+.contactInner { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: start; }
+.contactTitle { font-family: 'Orbitron', sans-serif; font-size: clamp(1.5rem, 2.5vw, 2.2rem); font-weight: 900; line-height: 1.1; margin-bottom: 16px; }
+.contactSub { color: var(--nemesis-grey); line-height: 1.6; margin-bottom: 32px; }
+.contactButtons { display: flex; flex-direction: column; gap: 12px; }
+.deckCard { padding: 40px 36px; border: 1px solid var(--nemesis-border); display: flex; flex-direction: column; gap: 16px; }
+.deckTitle { font-family: 'Orbitron', sans-serif; font-size: 0.85rem; font-weight: 700; letter-spacing: 0.08em; color: white; }
+.deckSub { font-size: 0.85rem; color: var(--nemesis-grey); line-height: 1.6; }
+.deckNote { font-family: 'JetBrains Mono', monospace; font-size: 0.6rem; color: var(--nemesis-grey-dim); text-align: center; letter-spacing: 0.1em; }
+
+@media (max-width: 1100px) { .tiersGrid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 900px) {
+  .audienceGrid { grid-template-columns: repeat(2, 1fr); }
+  .contactInner { grid-template-columns: 1fr; gap: 40px; }
+  .addonGrid { grid-template-columns: 1fr; }
+}
+@media (max-width: 600px) { .tiersGrid { grid-template-columns: 1fr; } }

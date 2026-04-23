@@ -1,0 +1,62 @@
+.page { padding-top: 112px; }
+
+.hero {
+  padding: 80px 0 60px;
+  border-bottom: 1px solid var(--nemesis-border);
+  background: linear-gradient(180deg, rgba(255,106,0,0.04) 0%, transparent 100%);
+}
+.title { font-size: clamp(2.5rem, 6vw, 5rem); font-weight: 900; line-height: 1; margin: 16px 0 20px; }
+.subtitle { color: var(--nemesis-grey); font-size: 1.05rem; max-width: 560px; line-height: 1.65; }
+
+.sectionTitle { font-size: clamp(1.5rem, 2.5vw, 2.2rem); font-weight: 900; margin-bottom: 12px; }
+.sectionSub { color: var(--nemesis-grey); max-width: 520px; margin-bottom: 48px; line-height: 1.6; }
+
+.mission {}
+.missionGrid { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: start; }
+.missionTitle { font-size: clamp(1.8rem, 3vw, 2.8rem); font-weight: 900; line-height: 1.1; margin-bottom: 24px; }
+.missionText { color: var(--nemesis-grey); line-height: 1.7; margin-bottom: 16px; font-size: 0.95rem; }
+
+.pillars { display: flex; flex-direction: column; gap: 16px; }
+.pillarCard { padding: 28px; border: 1px solid var(--nemesis-border); display: flex; flex-direction: column; gap: 10px; }
+.pillarIcon { font-size: 1.5rem; }
+.pillarTitle { font-family: 'Orbitron', sans-serif; font-size: 0.75rem; font-weight: 700; letter-spacing: 0.12em; color: var(--nemesis-orange); }
+.pillarDesc { font-size: 0.82rem; color: var(--nemesis-grey); line-height: 1.55; }
+
+.tech {}
+.techGrid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.techCard { padding: 28px; border: 1px solid var(--nemesis-border); display: flex; flex-direction: column; gap: 8px; }
+.techLabel { font-family: 'JetBrains Mono', monospace; font-size: 0.6rem; letter-spacing: 0.2em; color: var(--nemesis-grey-dim); text-transform: uppercase; }
+.techSpec { font-family: 'Orbitron', sans-serif; font-size: 0.9rem; font-weight: 700; color: var(--nemesis-orange); letter-spacing: 0.05em; }
+.techDetail { font-size: 0.8rem; color: var(--nemesis-grey); line-height: 1.55; margin-top: 4px; }
+
+.vision {}
+.timeline { display: flex; flex-direction: column; gap: 0; }
+.timelineItem {
+  display: flex;
+  gap: 32px;
+  padding: 32px 0;
+  border-bottom: 1px solid var(--nemesis-border);
+}
+.timelineItem:last-child { border-bottom: none; }
+.tlNum { font-family: 'Orbitron', sans-serif; font-size: 3rem; font-weight: 900; background: var(--grad-brand); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; flex-shrink: 0; line-height: 1; }
+.tlContent { display: flex; flex-direction: column; gap: 8px; }
+.tlYear { font-family: 'JetBrains Mono', monospace; font-size: 0.65rem; letter-spacing: 0.2em; color: var(--nemesis-orange); text-transform: uppercase; }
+.tlLabel { font-family: 'Orbitron', sans-serif; font-size: 1rem; font-weight: 700; letter-spacing: 0.06em; color: white; }
+.tlDesc { font-size: 0.85rem; color: var(--nemesis-grey); line-height: 1.6; max-width: 600px; }
+
+.contact {}
+.contactCard { max-width: 800px; margin: 0 auto; padding: 60px; text-align: center; border: 1px solid var(--nemesis-border); }
+.contactTitle { font-family: 'Orbitron', sans-serif; font-size: clamp(1.5rem, 3vw, 2.2rem); font-weight: 900; color: white; margin-bottom: 32px; }
+.contactLinks { display: flex; gap: 12px; flex-wrap: wrap; justify-content: center; }
+.contactLocation { font-family: 'JetBrains Mono', monospace; font-size: 0.65rem; letter-spacing: 0.15em; color: var(--nemesis-grey); margin-top: 24px; text-transform: uppercase; }
+
+@media (max-width: 900px) {
+  .missionGrid { grid-template-columns: 1fr; gap: 40px; }
+  .techGrid { grid-template-columns: 1fr 1fr; }
+  .contactCard { padding: 36px 24px; }
+}
+@media (max-width: 600px) {
+  .techGrid { grid-template-columns: 1fr; }
+  .timelineItem { flex-direction: column; gap: 12px; }
+  .tlNum { font-size: 2rem; }
+}

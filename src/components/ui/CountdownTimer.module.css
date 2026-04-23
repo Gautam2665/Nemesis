@@ -1,0 +1,60 @@
+.wrap {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.label {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.6rem;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  color: var(--nemesis-grey);
+  text-transform: uppercase;
+}
+
+.units {
+  display: flex;
+  align-items: center;
+  gap: 0;
+}
+
+.unit {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.digit {
+  font-family: 'Orbitron', sans-serif;
+  font-size: clamp(1.5rem, 3vw, 2.2rem);
+  font-weight: 900;
+  background: var(--grad-brand);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  line-height: 1;
+  min-width: 2.5ch;
+  text-align: center;
+}
+
+.unitLabel {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.5rem;
+  letter-spacing: 0.2em;
+  color: var(--nemesis-grey-dim);
+  margin-top: 4px;
+}
+
+.colon {
+  font-family: 'Orbitron', sans-serif;
+  font-size: clamp(1.2rem, 2.5vw, 1.8rem);
+  font-weight: 900;
+  color: var(--nemesis-orange-dim);
+  padding: 0 6px;
+  line-height: 1;
+  margin-bottom: 16px;
+  animation: pulse-live 1s ease-in-out infinite;
+}
+

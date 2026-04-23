@@ -1,0 +1,292 @@
+.page { padding-top: 112px; /* ticker 40 + nav 72 */ }
+
+/* ── HERO ── */
+.hero {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  margin-top: -112px;
+  padding-top: 112px;
+}
+.heroBg { position: absolute; inset: 0; z-index: 0; }
+.heroVideo { width: 100%; height: 100%; object-fit: cover; opacity: 0.35; }
+.heroOverlay {
+  position: absolute;
+  inset: 0;
+  background: var(--grad-hero);
+}
+.scanline {
+  position: absolute;
+  inset: 0;
+  background: repeating-linear-gradient(
+    0deg,
+    rgba(0,0,0,0.03) 0px,
+    rgba(0,0,0,0.03) 1px,
+    transparent 1px,
+    transparent 3px
+  );
+  pointer-events: none;
+}
+
+.heroContent {
+  position: relative;
+  z-index: 1;
+  padding-top: 80px;
+  padding-bottom: 120px;
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+.heroEyebrow { margin-bottom: 8px; }
+.heroTitle {
+  font-family: 'Orbitron', sans-serif;
+  font-size: clamp(3rem, 8vw, 7rem);
+  font-weight: 900;
+  line-height: 1;
+  letter-spacing: -0.01em;
+  text-transform: uppercase;
+  color: white;
+}
+.heroGlitch {
+  font-size: clamp(1.8rem, 4.5vw, 4rem) !important;
+  background: var(--grad-brand);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+.heroSub {
+  font-size: 1rem;
+  color: var(--nemesis-grey);
+  max-width: 500px;
+  line-height: 1.7;
+}
+.heroCtas {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-top: 8px;
+}
+.heroTimer { margin-top: 16px; }
+.heroScroll {
+  position: absolute;
+  bottom: 40px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  z-index: 1;
+}
+.scrollLine {
+  width: 1px;
+  height: 60px;
+  background: linear-gradient(to bottom, var(--nemesis-orange), transparent);
+  animation: fade-up 2s ease-in-out infinite;
+}
+.scrollLabel {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.55rem;
+  letter-spacing: 0.3em;
+  color: var(--nemesis-grey-dim);
+  text-transform: uppercase;
+}
+
+/* ── STATS ── */
+.stats {}
+.statsGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+.statItem { border: 1px solid var(--nemesis-border); animation: border-shimmer 4s ease-in-out infinite; }
+.statSub {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.55rem;
+  letter-spacing: 0.15em;
+  color: var(--nemesis-grey-dim);
+  margin-top: 4px;
+}
+
+/* ── FEATURED TOURNAMENT ── */
+.featured {}
+.tourneyCard {
+  display: grid;
+  grid-template-columns: 1fr 1.5fr;
+  gap: 60px;
+  align-items: center;
+  background: var(--grad-card);
+  border: 1px solid var(--nemesis-border);
+  border-radius: 12px;
+  padding: 60px;
+}
+.tourneyLeft { display: flex; flex-direction: column; gap: 24px; }
+.nmnLogo { filter: drop-shadow(0 0 20px rgba(255,106,0,0.5)); }
+.tourneyMeta { display: flex; flex-direction: column; gap: 12px; }
+.tourneyTitle {
+  font-family: 'Orbitron', sans-serif;
+  font-size: clamp(1.5rem, 2.5vw, 2.2rem);
+  font-weight: 900;
+  line-height: 1.1;
+  color: white;
+}
+.tourneyGame {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.7rem;
+  letter-spacing: 0.12em;
+  color: var(--nemesis-orange);
+  text-transform: uppercase;
+}
+
+.tourneyRight { display: flex; flex-direction: column; gap: 32px; }
+.tourneyStats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+.prizeNum {
+  font-family: 'Orbitron', sans-serif;
+  font-size: clamp(1rem, 1.8vw, 1.5rem);
+  font-weight: 900;
+  background: var(--grad-brand);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+.prizeLabel {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.55rem;
+  letter-spacing: 0.18em;
+  color: var(--nemesis-grey);
+  margin-top: 4px;
+  text-transform: uppercase;
+}
+
+.slotWrap { display: flex; flex-direction: column; gap: 8px; }
+.slotTop { display: flex; justify-content: space-between; align-items: center; }
+.slotText { font-family: 'JetBrains Mono', monospace; font-size: 0.65rem; letter-spacing: 0.12em; color: var(--nemesis-grey); text-transform: uppercase; }
+.slotCount { font-family: 'Orbitron', sans-serif; font-size: 0.85rem; font-weight: 700; color: var(--nemesis-orange); }
+.slotPct { font-family: 'JetBrains Mono', monospace; font-size: 0.6rem; color: var(--nemesis-grey-dim); }
+.tourneyCtas { display: flex; gap: 16px; flex-wrap: wrap; }
+
+/* ── LEGACY ── */
+.legacy {}
+.legacyTitle {
+  font-size: clamp(1.8rem, 3.5vw, 3rem);
+  font-weight: 900;
+  margin-bottom: 16px;
+}
+.legacySub {
+  color: var(--nemesis-grey);
+  max-width: 600px;
+  margin-bottom: 48px;
+  line-height: 1.7;
+}
+.legacyGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+.legacyReel {
+  min-height: 340px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--nemesis-border);
+}
+.reelPlaceholder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  text-align: center;
+  padding: 40px;
+}
+.reelPlay {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  background: rgba(255,106,0,0.1);
+  border: 2px solid var(--nemesis-orange);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  color: var(--nemesis-orange);
+  animation: glow-pulse 2s ease-in-out infinite;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+.reelPlay:hover { background: rgba(255,106,0,0.2); }
+.reelLabel { font-family: 'Orbitron', sans-serif; font-size: 0.8rem; letter-spacing: 0.1em; color: white; }
+.reelSub { font-family: 'JetBrains Mono', monospace; font-size: 0.6rem; color: var(--nemesis-grey-dim); }
+
+.techSpecs { display: flex; flex-direction: column; gap: 16px; }
+.specCard { padding: 28px; border: 1px solid var(--nemesis-border); }
+.specTitle { font-family: 'Orbitron', sans-serif; font-size: 0.7rem; letter-spacing: 0.15em; color: var(--nemesis-orange); margin-bottom: 20px; }
+.specRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 0;
+  border-bottom: 1px solid rgba(255,106,0,0.08);
+}
+.specRow:last-child { border-bottom: none; }
+.specKey { font-family: 'JetBrains Mono', monospace; font-size: 0.6rem; letter-spacing: 0.12em; color: var(--nemesis-grey-dim); text-transform: uppercase; }
+.specVal { font-family: 'JetBrains Mono', monospace; font-size: 0.65rem; color: var(--nemesis-white); text-align: right; }
+
+.milestoneCard { padding: 24px 28px; border: 1px solid var(--nemesis-border); }
+.milestone { display: flex; align-items: center; gap: 20px; }
+.msNum { font-family: 'Orbitron', sans-serif; font-size: 2.5rem; font-weight: 900; background: var(--grad-brand); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; flex-shrink: 0; }
+.msTitle { font-family: 'Orbitron', sans-serif; font-size: 0.75rem; letter-spacing: 0.1em; color: white; margin-bottom: 6px; }
+.msSub { font-size: 0.8rem; color: var(--nemesis-grey); line-height: 1.5; }
+
+/* ── COMMUNITY ── */
+.communityInner {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  align-items: center;
+}
+.communityTitle {
+  font-size: clamp(2rem, 4vw, 3.5rem);
+  font-weight: 900;
+  line-height: 1.1;
+  margin-bottom: 20px;
+}
+.communitySub { color: var(--nemesis-grey); line-height: 1.7; margin-bottom: 32px; max-width: 440px; }
+.communityActions { display: flex; gap: 16px; flex-wrap: wrap; }
+.communityStats {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+.commStat { padding: 32px 24px; text-align: center; border: 1px solid var(--nemesis-border); }
+.commNum { font-family: 'Orbitron', sans-serif; font-size: clamp(1.5rem, 2.5vw, 2rem); font-weight: 900; background: var(--grad-brand); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+.commLabel { font-family: 'JetBrains Mono', monospace; font-size: 0.6rem; letter-spacing: 0.15em; color: var(--nemesis-grey); margin-top: 8px; text-transform: uppercase; }
+
+/* ── SPONSOR CTA ── */
+.sponsorCta {
+  background: linear-gradient(135deg, rgba(255,106,0,0.08) 0%, rgba(192,57,43,0.05) 100%);
+  border-top: 1px solid var(--nemesis-border);
+  border-bottom: 1px solid var(--nemesis-border);
+  padding: 80px 0;
+}
+.ctaInner { display: flex; justify-content: space-between; align-items: center; gap: 40px; flex-wrap: wrap; }
+.ctaTitle { font-family: 'Orbitron', sans-serif; font-size: clamp(1.5rem, 3vw, 2.5rem); font-weight: 900; color: white; margin-bottom: 12px; }
+.ctaSub { color: var(--nemesis-grey); max-width: 500px; line-height: 1.6; }
+
+/* ── RESPONSIVE ── */
+@media (max-width: 900px) {
+  .statsGrid { grid-template-columns: repeat(2, 1fr); }
+  .tourneyCard { grid-template-columns: 1fr; gap: 32px; padding: 32px; }
+  .legacyGrid { grid-template-columns: 1fr; }
+  .communityInner { grid-template-columns: 1fr; gap: 40px; }
+  .ctaInner { flex-direction: column; align-items: flex-start; }
+}
+@media (max-width: 600px) {
+  .statsGrid { grid-template-columns: repeat(2, 1fr); }
+  .tourneyStats { grid-template-columns: 1fr 1fr; }
+  .communityStats { grid-template-columns: repeat(2, 1fr); }
+}

@@ -1,0 +1,221 @@
+.page { padding-top: 112px; }
+
+/* ── HERO ── */
+.hero {
+  padding: 60px 0 40px;
+  border-bottom: 1px solid var(--nemesis-border);
+  background: linear-gradient(180deg, rgba(255,106,0,0.05) 0%, transparent 100%);
+}
+.title {
+  font-size: clamp(2.5rem, 6vw, 5rem);
+  font-weight: 900;
+  line-height: 1;
+  margin: 16px 0 12px;
+}
+.heroSub {
+  color: var(--nemesis-grey);
+  font-size: 1rem;
+  line-height: 1.6;
+  max-width: 560px;
+}
+
+/* ── SLOT METER ── */
+.meterSection { padding: 40px 0 0; }
+.meterCard {
+  background: rgba(255,106,0,0.04);
+  border: 1px solid rgba(255,106,0,0.25);
+  border-radius: 12px;
+  padding: 32px 36px;
+}
+.meterTop {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+.meterLeft { display: flex; flex-direction: column; gap: 12px; }
+.meterCount { display: flex; align-items: baseline; gap: 10px; }
+.meterNum {
+  font-family: 'Orbitron', sans-serif;
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  font-weight: 900;
+  color: var(--nemesis-orange);
+  line-height: 1;
+}
+.meterOf {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.8rem;
+  color: var(--nemesis-grey);
+  letter-spacing: 0.05em;
+}
+.meterPct {
+  font-family: 'Orbitron', sans-serif;
+  font-size: clamp(2.5rem, 6vw, 4rem);
+  font-weight: 900;
+  color: rgba(255,106,0,0.2);
+  line-height: 1;
+  text-align: right;
+}
+.meterBottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 16px;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.meterRemain {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.78rem;
+  color: var(--nemesis-grey);
+}
+
+/* ── TABLE SECTION ── */
+.tableSection { padding-top: 60px; }
+.tableHeader { margin-bottom: 36px; }
+.tableTitle {
+  font-size: clamp(1.6rem, 4vw, 2.8rem);
+  font-weight: 900;
+  margin-top: 8px;
+}
+
+/* Wrapper with subtle glassmorphism */
+.tableWrap {
+  background: var(--nemesis-dark);
+  border: 1px solid var(--nemesis-border);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+/* Header row */
+.tableHead {
+  display: grid;
+  grid-template-columns: 110px 1fr 1fr 140px;
+  gap: 0;
+  padding: 14px 24px;
+  background: rgba(255,106,0,0.08);
+  border-bottom: 1px solid rgba(255,106,0,0.2);
+  font-family: 'Orbitron', sans-serif;
+  font-size: 0.6rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  color: var(--nemesis-orange);
+}
+
+/* Body */
+.tableBody { display: flex; flex-direction: column; }
+
+.tableRow {
+  display: grid;
+  grid-template-columns: 110px 1fr 1fr 140px;
+  gap: 0;
+  padding: 16px 24px;
+  border-bottom: 1px solid var(--nemesis-border);
+  transition: background 0.2s ease;
+  animation: row-enter 0.4s ease both;
+}
+.tableRow:last-child { border-bottom: none; }
+.tableRow:hover { background: rgba(255,106,0,0.04); }
+.rowTop3 { background: rgba(255,106,0,0.03); }
+
+@keyframes row-enter {
+  from { opacity: 0; transform: translateX(-8px); }
+  to   { opacity: 1; transform: translateX(0); }
+}
+
+.colSlot { display: flex; align-items: center; }
+.colName { display: flex; align-items: center; }
+.colTeam { display: flex; align-items: center; }
+.colTime { display: flex; align-items: center; justify-content: flex-end; }
+
+.slot {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.78rem;
+  color: var(--nemesis-grey);
+  font-weight: 600;
+}
+.slotTop { color: var(--nemesis-orange); }
+
+.playerName {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: var(--nemesis-white);
+}
+.teamName {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.75rem;
+  color: var(--nemesis-grey);
+}
+.timeVal {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.7rem;
+  color: var(--nemesis-grey-dim, #555);
+}
+
+/* ── EMPTY STATE ── */
+.empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  padding: 80px 20px;
+  text-align: center;
+  border: 1px dashed var(--nemesis-border);
+  border-radius: 10px;
+}
+.emptyIcon { font-size: 3rem; opacity: 0.4; }
+.emptyTitle {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 1.2rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+.emptySub { color: var(--nemesis-grey); font-size: 0.9rem; }
+
+/* ── BOTTOM CTA ── */
+.bottomCta {
+  padding: 60px 0 80px;
+  margin-top: 60px;
+  border-top: 1px solid var(--nemesis-border);
+  background: linear-gradient(180deg, transparent 0%, rgba(255,106,0,0.03) 100%);
+}
+.ctaInner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+.ctaTitle {
+  font-family: 'Orbitron', sans-serif;
+  font-size: clamp(1.2rem, 3vw, 1.8rem);
+  font-weight: 900;
+  color: var(--nemesis-orange);
+}
+.ctaSub {
+  color: var(--nemesis-grey);
+  font-size: 0.9rem;
+  margin-top: 6px;
+}
+
+/* ── RESPONSIVE ── */
+@media (max-width: 768px) {
+  .meterCard { padding: 20px; }
+  .tableHead,
+  .tableRow {
+    grid-template-columns: 90px 1fr 1fr;
+  }
+  .colTime { display: none; }
+  .meterPct { display: none; }
+  .ctaInner { flex-direction: column; align-items: flex-start; }
+}
+@media (max-width: 540px) {
+  .tableHead,
+  .tableRow {
+    grid-template-columns: 80px 1fr;
+  }
+  .colTeam { display: none; }
+}
